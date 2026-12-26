@@ -18,12 +18,6 @@
 
 ---
 
-### 其他项目
-
-- **[auto_szb](https://github.com/Sagisawa/auto_szb)** — `Python`
-
----
-
 ### ☕ 赞助与支持 (Sponsor)
 
 如果这些项目对你有帮助，欢迎请我喝杯咖啡（祝天天开心，天天掉金！）：
