@@ -2,9 +2,6 @@
 
 玩家与开发者，专注构建轻量化、高性能的游戏工具、本地缓存代理与桌面应用。
 
-- **技术栈**：Go · TypeScript · React · Kotlin · Python
-- **方向**：静态资源缓存代理 · 桌面浏览器集成 · Android Xposed / LSPatch 工具链
-
 ---
 
 ### Granblue Fantasy 工具生态
